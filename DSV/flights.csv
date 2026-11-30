@@ -1,0 +1,31 @@
+flight_id,airline,distance,departure_delay,arrival_delay
+F001,Air India,350,5,2
+F002,IndiGo,450,12,15
+F003,Vistara,620,8,5
+F004,SpiceJet,780,25,30
+F005,Air India,950,15,12
+F006,IndiGo,1100,3,0
+F007,Vistara,1250,18,20
+F008,SpiceJet,1400,30,35
+F009,Air India,1550,10,8
+F010,IndiGo,1700,22,25
+F011,Vistara,1850,7,4
+F012,SpiceJet,2000,35,40
+F013,Air India,2150,14,10
+F014,IndiGo,2300,5,3
+F015,Vistara,2450,28,32
+F016,SpiceJet,2600,40,45
+F017,Air India,2750,12,9
+F018,IndiGo,2900,9,6
+F019,Vistara,3050,32,38
+F020,SpiceJet,3200,20,22
+F021,Air India,3350,16,14
+F022,IndiGo,3500,6,2
+F023,Vistara,3650,45,50
+F024,SpiceJet,3800,27,30
+F025,Air India,3950,11,8
+F026,IndiGo,4100,4,1
+F027,Vistara,4250,24,28
+F028,SpiceJet,4400,38,42
+F029,Air India,4550,18,20
+F030,IndiGo,4700,7,5

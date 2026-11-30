@@ -1,0 +1,31 @@
+Product_ID,Product,Category,Quantity_Sold,Sales
+P001,Laptop,Electronics,12,720000
+P002,Smartphone,Electronics,25,625000
+P003,Headphones,Electronics,40,120000
+P004,T-Shirt,Clothing,35,52500
+P005,Jeans,Clothing,28,84000
+P006,Novel,Books,45,45000
+P007,Tablet,Electronics,18,360000
+P008,Jacket,Clothing,20,100000
+P009,Smartwatch,Electronics,30,240000
+P010,Textbook,Books,50,60000
+P011,Keyboard,Electronics,55,82500
+P012,Shoes,Clothing,32,96000
+P013,Monitor,Electronics,15,300000
+P014,Fiction Book,Books,42,42000
+P015,Camera,Electronics,10,500000
+P016,Saree,Clothing,22,110000
+P017,Mouse,Electronics,60,90000
+P018,Science Book,Books,38,57000
+P019,Earbuds,Electronics,48,144000
+P020,Kurta,Clothing,27,67500
+P021,Printer,Electronics,14,210000
+P022,Denim Jeans,Clothing,31,93000
+P023,History Book,Books,46,69000
+P024,Gaming Laptop,Electronics,8,480000
+P025,Formal Shirt,Clothing,24,72000
+P026,Bluetooth Speaker,Electronics,36,108000
+P027,Running Shoes,Clothing,29,116000
+P028,Programming Book,Books,41,82000
+P029,Power Bank,Electronics,52,78000
+P030,Winter Jacket,Clothing,17,136000
